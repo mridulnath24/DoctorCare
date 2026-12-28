@@ -1,0 +1,704 @@
+{
+  "app": {
+    "name": "DoctorCare",
+    "subtitle": "Offline Chamber Management",
+    "offlineReady": "Offline Ready",
+    "dbConnected": "Local SQLite Connected",
+    "dbUnavailable": "Desktop bridge unavailable"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "patients": "Patients",
+    "newConsultation": "New Consultation",
+    "prescriptions": "Prescriptions",
+    "medicines": "Medicine Library",
+    "appointments": "Appointments",
+    "reports": "Reports",
+    "backup": "Backup & Sync",
+    "settings": "Settings",
+    "consultationHistory": "Consultation History"
+  },
+  "header": {
+    "searchPlaceholder": "Search patient by name, ID, or phone...",
+    "notifications": "Notifications",
+    "noNotifications": "No active alerts right now.",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "doctorAccount": "Chamber Doctor"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "view": "View",
+    "archive": "Archive",
+    "restore": "Restore",
+    "close": "Close",
+    "confirm": "Confirm",
+    "loading": "Loading...",
+    "retry": "Retry",
+    "back": "Back",
+    "actions": "Actions",
+    "all": "All",
+    "optional": "Optional",
+    "noneRecorded": "None recorded",
+    "years": "yrs",
+    "visits": "visits",
+    "date": "Date",
+    "status": "Status",
+    "active": "Active",
+    "archived": "Archived",
+    "male": "Male",
+    "female": "Female",
+    "other": "Other",
+    "change": "Change"
+  },
+  "dashboard": {
+    "title": "Chamber Overview",
+    "subtitle": "Live statistics from your local patient database.",
+    "totalPatients": "Total Patients",
+    "todayPatients": "Today's New Patients",
+    "todayConsultations": "Today's Consultations",
+    "monthConsultations": "This Month's Visits",
+    "totalPrescriptions": "Total Prescriptions",
+    "upcomingAppointments": "Upcoming Appointments",
+    "quickActions": "Quick Actions",
+    "registerPatient": "Register New Patient",
+    "startConsultation": "Start Consultation",
+    "searchPatient": "Search Patient",
+    "createPrescription": "Create Prescription",
+    "recentPatients": "Recent Patients",
+    "recentConsultations": "Recent Consultations",
+    "noRecentPatients": "No patients registered yet. Register your first patient to begin.",
+    "noRecentConsultations": "No consultations recorded yet."
+  },
+  "patients": {
+    "title": "Patients",
+    "subtitle": "Manage chamber patient records securely offline.",
+    "registerNew": "Register Patient",
+    "editPatient": "Edit Patient",
+    "searchPlaceholder": "Search by name, Bangla name, ID, or phone...",
+    "filterGender": "Gender",
+    "sortBy": "Sort by",
+    "sortRecent": "Most Recent",
+    "sortName": "Name (A–Z)",
+    "sortCode": "Patient ID",
+    "showArchived": "Show archived",
+    "emptyTitle": "No patients found",
+    "emptyDescription": "Register a new patient or adjust your search and filter criteria.",
+    "totalCount": "{{count}} patient(s)",
+    "patientId": "Patient ID",
+    "fullName": "Full Name",
+    "banglaName": "Bangla Name",
+    "ageYears": "Age (Years)",
+    "dateOfBirth": "Date of Birth",
+    "gender": "Gender",
+    "phone": "Phone Number",
+    "altPhone": "Alternative Phone",
+    "address": "Address",
+    "bloodGroup": "Blood Group",
+    "emergencyContact": "Emergency Contact",
+    "knownAllergies": "Known Allergies",
+    "chronicConditions": "Chronic Conditions",
+    "notes": "Clinical / Chamber Notes",
+    "registeredAt": "Registered",
+    "lastVisit": "Last Visit",
+    "duplicateTitle": "Possible Duplicate Patient Detected",
+    "duplicateDescription": "An existing record matches the phone number or name you entered. Please review before registering a new record. DoctorCare never merges records automatically.",
+    "registerAnyway": "Register as New Patient",
+    "reviewExisting": "Open Existing",
+    "archiveTitle": "Archive Patient Record?",
+    "archiveDescription": "This will hide {{name}} from the active directory without deleting any medical history. You can restore this record at any time.",
+    "restoreSuccess": "Patient restored to active directory.",
+    "archiveSuccess": "Patient archived safely.",
+    "createSuccess": "Patient registered successfully.",
+    "updateSuccess": "Patient details updated.",
+    "personalInfo": "Personal Information",
+    "medicalAlerts": "Medical Alerts & Conditions",
+    "visitHistory": "Visit History",
+    "addVisitNote": "Record Quick Visit",
+    "noVisitsTitle": "No visits recorded yet",
+    "noVisitsDesc": "Consultations linked to this patient will appear here chronologically.",
+    "prescriptionsTab": "Prescriptions",
+    "noPrescriptionsYet": "Prescription builder is scheduled for Phase 5. Saved prescriptions will appear here.",
+    "validationAgeOrDob": "Provide either age or date of birth.",
+    "validationRequired": "This field is required.",
+    "reasonPhone": "Matching phone",
+    "reasonName": "Matching name",
+    "reasonBoth": "Matching name & phone"
+  },
+  "visit": {
+    "modalTitle": "Record Consultation Visit",
+    "chiefComplaints": "Chief Complaints",
+    "bloodPressure": "Blood Pressure (mmHg)",
+    "pulse": "Pulse (bpm)",
+    "temperatureF": "Temperature (°F)",
+    "weightKg": "Weight (kg)",
+    "heightCm": "Height (cm)",
+    "diagnosis": "Diagnosis",
+    "notes": "Doctor's Notes",
+    "followUpDate": "Follow-up Date",
+    "savedSuccess": "Consultation visit recorded.",
+    "bmiLabel": "BMI"
+  },
+  "planned": {
+    "phaseBadge": "Phase {{phase}} Planned",
+    "description": "This module is architected in the database schema and navigation. It will be implemented in the next milestone so every feature stays tested and reliable.",
+    "goToPatients": "Go to Patients",
+    "goToDashboard": "Back to Dashboard"
+  },
+  "settings": {
+    "title": "Settings & Profiles",
+    "subtitle": "Configure doctor credentials, chamber details, prescription layout, and application preferences.",
+    "tabs": {
+      "doctor": "Doctor Profile",
+      "chamber": "Chamber Profile",
+      "prescription": "Prescription Preferences",
+      "app": "Application Settings"
+    },
+    "doctor": {
+      "heading": "Doctor Profile",
+      "description": "This information appears in the header of printed prescriptions.",
+      "fullName": "Doctor's Full Name (English)",
+      "banglaName": "Doctor's Name (Bangla)",
+      "qualifications": "Qualifications / Degrees",
+      "specialty": "Specialization",
+      "bmdcRegNo": "BMDC Registration Number",
+      "designation": "Designation",
+      "phone": "Contact Phone",
+      "signatureLabel": "Signature Caption",
+      "profilePhoto": "Profile Photo",
+      "uploadPhoto": "Upload Photo",
+      "removePhoto": "Remove Photo",
+      "photoHint": "PNG, JPEG, or WebP up to 500 KB.",
+      "saveSuccess": "Doctor profile saved successfully."
+    },
+    "chamber": {
+      "heading": "Chamber Profile",
+      "description": "Details for your chamber printed on prescriptions and receipts.",
+      "chamberName": "Chamber Name (English)",
+      "banglaChamberName": "Chamber Name (Bangla)",
+      "address": "Chamber Address (English)",
+      "banglaAddress": "Chamber Address (Bangla)",
+      "phone": "Phone Number",
+      "altPhone": "Alternative Phone Number",
+      "visitingHours": "Visiting Hours",
+      "logo": "Chamber Logo",
+      "uploadLogo": "Upload Logo",
+      "removeLogo": "Remove Logo",
+      "logoHint": "PNG, JPEG, or WebP up to 500 KB.",
+      "saveSuccess": "Chamber profile saved successfully."
+    },
+    "prescription": {
+      "heading": "Prescription Preferences",
+      "description": "Default layout options for upcoming prescription printing and PDF export.",
+      "defaultLanguage": "Default Prescription Language",
+      "paperSize": "Paper Size",
+      "paperA4Only": "A4 (210 × 297 mm)",
+      "showDoctorPhoto": "Show doctor photo on prescription",
+      "showChamberLogo": "Show chamber logo on prescription",
+      "showBmdcRegNo": "Show BMDC registration number",
+      "footerText": "Prescription Footer Text",
+      "signatureAreaText": "Doctor Signature Area Label",
+      "saveSuccess": "Prescription preferences saved."
+    },
+    "app": {
+      "heading": "Application Settings",
+      "description": "Customize interface language, theme, lock configuration, and storage info.",
+      "language": "Interface Language",
+      "theme": "Appearance Theme",
+      "lockHeading": "Application Lock (Configuration Only)",
+      "lockNote": "UI and configuration are stored locally now. PIN/password enforcement is scheduled for Phase 8.",
+      "lockEnabled": "Enable inactivity app lock (planned)",
+      "lockTimeout": "Lock Timeout (minutes)",
+      "dbStatus": "Local Database Status",
+      "dbConnected": "Connected (SQLite WAL)",
+      "dbMigrations": "Applied Migrations",
+      "dbEncryption": "Encryption at Rest",
+      "encryptionPlanned": "Not enabled yet (planned for Phase 8)",
+      "backupLocation": "Backup Location (Placeholder)",
+      "backupHint": "Automatic backup to this folder will be activated in Phase 6.",
+      "saveSuccess": "Application settings saved."
+    }
+  },
+  "consultation": {
+    "newTitle": "New Consultation",
+    "editTitle": "Edit Consultation",
+    "historyTitle": "Consultation History",
+    "historySubtitle": "Search, review, edit, and archive recorded chamber visits.",
+    "detailTitle": "Consultation Record",
+    "selectPatient": "Select Patient",
+    "selectPatientPlaceholder": "Search patient by name, ID, or phone...",
+    "noPatientSelected": "Select an existing patient to start documenting this consultation.",
+    "changePatient": "Change Patient",
+    "clinicalSafetyNotice": "Documentation workspace only. DoctorCare does not diagnose diseases or prescribe medicines automatically.",
+    "types": {
+      "new_visit": "New Visit",
+      "follow_up": "Follow-up",
+      "emergency": "Emergency",
+      "review": "Report Review"
+    },
+    "status": {
+      "draft": "Draft",
+      "finalized": "Finalized"
+    },
+    "sections": {
+      "visit": "Visit Information",
+      "complaints": "Chief Complaints",
+      "history": "History",
+      "vitals": "Vital Signs",
+      "exam": "Clinical Examination",
+      "assessment": "Assessment",
+      "plan": "Plan & Follow-up"
+    },
+    "fields": {
+      "visitId": "Visit ID",
+      "visitDate": "Date & Time",
+      "consultationType": "Consultation Type",
+      "complaint": "Complaint",
+      "duration": "Duration",
+      "addComplaint": "Add Complaint",
+      "presentIllnessHistory": "History of Present Illness",
+      "relevantMedicalHistory": "Relevant Medical History",
+      "previousDiseases": "Previous Diseases",
+      "currentMedications": "Current Medications",
+      "knownAllergies": "Known Allergies",
+      "familyHistory": "Family History",
+      "personalHistory": "Personal History",
+      "bpSystolic": "Systolic BP (mmHg)",
+      "bpDiastolic": "Diastolic BP (mmHg)",
+      "pulse": "Pulse (bpm)",
+      "temperatureF": "Temperature (°F)",
+      "respiratoryRate": "Respiratory Rate (/min)",
+      "oxygenSaturation": "SpO2 (%)",
+      "weightKg": "Weight (kg)",
+      "heightCm": "Height (cm)",
+      "bmi": "BMI (Auto)",
+      "generalExamination": "General Examination",
+      "systemicExamination": "Systemic Examination",
+      "clinicalExamination": "Relevant Findings",
+      "diagnosis": "Clinical Diagnosis",
+      "additionalDiagnosis": "Additional Diagnosis",
+      "investigationAdvice": "Investigation Recommendations",
+      "doctorNotes": "Doctor's Clinical Notes",
+      "treatmentPlan": "Treatment Plan",
+      "nonMedicationAdvice": "Non-medication Advice",
+      "followUpDate": "Follow-up Date",
+      "followUpInstructions": "Follow-up Instructions",
+      "editReason": "Reason for Edit (saved in revision history)"
+    },
+    "actions": {
+      "saveDraft": "Save Draft",
+      "finalize": "Finalize & Save Consultation",
+      "updateConsultation": "Save New Revision",
+      "viewHistory": "Consultation History",
+      "startFull": "Start Full Consultation",
+      "openReadOnly": "Open Read-Only"
+    },
+    "confirmFinalize": {
+      "title": "Finalize Consultation Record?",
+      "description": "Please confirm that you have reviewed the entered patient findings and notes. You can still make tracked revisions later if needed.",
+      "confirm": "Confirm & Finalize"
+    },
+    "archive": {
+      "title": "Archive Consultation?",
+      "description": "Archiving hides {{visitCode}} from active lists and dashboard counts without deleting its history or revisions."
+    },
+    "previousVisits": {
+      "title": "Previous Visits (Historical)",
+      "badge": "Read-Only Reference",
+      "empty": "No previous consultations recorded for this patient.",
+      "prescriptionsNote": "Prescriptions will appear here after Phase 5."
+    },
+    "revisions": {
+      "title": "Revision History",
+      "current": "Current Revision v{{version}}",
+      "previous": "Revision v{{version}}",
+      "empty": "No previous edits recorded yet."
+    },
+    "filters": {
+      "searchPlaceholder": "Search by patient name, ID, phone, or Visit ID...",
+      "dateFrom": "From Date",
+      "dateTo": "To Date",
+      "allStatuses": "All Statuses"
+    },
+    "messages": {
+      "createdDraft": "Consultation draft saved.",
+      "createdFinalized": "Consultation finalized and saved.",
+      "updated": "Consultation updated (new revision saved).",
+      "archived": "Consultation archived safely.",
+      "restored": "Consultation restored."
+    }
+  },
+  "medicines": {
+    "title": "Medicine Library",
+    "subtitle": "Maintain your trusted chamber medicine catalog offline. Imported records are clearly labeled.",
+    "addNew": "Add Medicine",
+    "editTitle": "Edit Medicine",
+    "viewTitle": "Medicine Details",
+    "searchPlaceholder": "Search by brand, Bangla name, generic, strength, or manufacturer...",
+    "favoritesOnly": "Favorites only",
+    "emptyTitle": "No medicines found",
+    "emptyDescription": "Add a custom medicine or import a verified UTF-8 CSV file to populate your library.",
+    "unverifiedNotice": "DoctorCare ships without fabricated medicine data. Always verify imported or custom medicine details before prescribing.",
+    "fields": {
+      "brandName": "Brand Name (English)",
+      "banglaBrandName": "Brand Name (Bangla)",
+      "genericName": "Generic Name",
+      "strength": "Strength",
+      "dosageForm": "Dosage Form",
+      "manufacturer": "Manufacturer",
+      "category": "Therapeutic Category",
+      "route": "Route",
+      "packSize": "Pack Size",
+      "defaultInstructions": "Default Dosage Instructions",
+      "source": "Source Type",
+      "sourceName": "Source Name",
+      "verificationStatus": "Verification Status"
+    },
+    "sources": {
+      "all": "All Sources",
+      "custom": "Custom (Doctor)",
+      "imported": "Imported (CSV)",
+      "starter": "Starter"
+    },
+    "verification": {
+      "unverified": "Unverified",
+      "doctor_verified": "Doctor Verified",
+      "imported_unverified": "Imported · Unverified"
+    },
+    "filters": {
+      "dosageForm": "Dosage Form",
+      "manufacturer": "Manufacturer",
+      "category": "Category",
+      "allForms": "All Forms",
+      "allManufacturers": "All Manufacturers",
+      "allCategories": "All Categories"
+    },
+    "csv": {
+      "template": "CSV Template",
+      "import": "Import CSV",
+      "export": "Export CSV",
+      "exportAll": "Export All",
+      "exportCustom": "Export Custom",
+      "exportFavorites": "Export Favorites",
+      "importTitle": "Import Medicines from UTF-8 CSV",
+      "sourceNameLabel": "Source Name / Reference",
+      "sourceNamePlaceholder": "e.g. Chamber Master List 2026",
+      "chooseFile": "Choose CSV File",
+      "skipDuplicates": "Skip duplicate rows automatically (recommended)",
+      "previewSummary": "Total: {{total}} · Valid: {{valid}} · Duplicates: {{duplicates}} · Errors: {{errors}}",
+      "confirmImport": "Import {{count}} Row(s)",
+      "importDone": "Imported {{imported}} medicine(s). Skipped duplicates: {{skipped}}. Errors: {{errors}}.",
+      "missingBrandColumn": "CSV is missing the required 'brand_name' column."
+    },
+    "duplicate": {
+      "title": "Possible Duplicate Medicine Found",
+      "description": "A matching medicine (same brand, strength, and form) already exists. DoctorCare never merges medicines automatically.",
+      "addAnyway": "Add as Separate Entry"
+    },
+    "archive": {
+      "title": "Archive Medicine?",
+      "description": "{{name}} will be hidden from active search without altering any past prescriptions."
+    },
+    "selector": {
+      "placeholder": "Search medicine library...",
+      "recentlyUsed": "Recently Used",
+      "favorites": "Favorites",
+      "noMatches": "No matching medicines."
+    },
+    "messages": {
+      "created": "Medicine added to library.",
+      "updated": "Medicine updated.",
+      "archived": "Medicine archived safely.",
+      "restored": "Medicine restored."
+    }
+  },
+  "prescriptions": {
+    "title": "Prescriptions",
+    "subtitle": "{{count}} prescriptions recorded",
+    "status": {
+      "all": "All Statuses",
+      "draft": "Draft",
+      "finalized": "Finalized",
+      "archived": "Archived"
+    },
+    "badges": {
+      "standalone": "Standalone",
+      "custom": "Custom",
+      "catalog": "Catalog"
+    },
+    "actions": {
+      "new": "New Prescription",
+      "preview": "Preview",
+      "duplicate": "Duplicate as Draft",
+      "saveDraft": "Save Draft",
+      "saveRevision": "Save Revision",
+      "saveAndPreview": "Save & Preview",
+      "finalize": "Finalize Prescription",
+      "returnToEditor": "Return to Editor",
+      "savePdf": "Save as PDF",
+      "print": "Print",
+      "deletePermanent": "Delete Permanently"
+    },
+    "filters": {
+      "searchPlaceholder": "Search by patient name, ID, or Rx number...",
+      "dateFrom": "From date",
+      "dateTo": "To date"
+    },
+    "table": {
+      "code": "Rx No",
+      "patient": "Patient",
+      "date": "Date",
+      "medicines": "Medicines",
+      "status": "Status"
+    },
+    "empty": {
+      "title": "No prescriptions found",
+      "description": "Create a new prescription from here or directly from a consultation record."
+    },
+    "editor": {
+      "newTitle": "New Prescription",
+      "subtitle": "All dosage templates are editable suggestions only. Always review before finalizing.",
+      "selectPatient": "Select an existing patient",
+      "linkedConsultation": "Consultation:",
+      "noConsultation": "No linked consultation (Standalone)",
+      "addMedicine": "Add Medicine from Library",
+      "addCustom": "Custom Medicine Entry",
+      "customEntryNote": "Custom entries are clearly labeled and stored separately from the Medicine Library catalog.",
+      "brandNamePlaceholder": "Medicine / brand name *",
+      "addCustomRow": "Add Custom Row",
+      "safetyNote": "Schedule templates (frequency, timing, route) are input shortcuts only. DoctorCare never prescribes or decides doses automatically, and does not perform drug interaction checking.",
+      "emptyMedicines": "No medicines added yet. Select from the Medicine Library above or add a custom entry.",
+      "instructionsPlaceholder": "Special instructions (Bangla or English)",
+      "moveUp": "Move up",
+      "moveDown": "Move down",
+      "revisionNotice": "This prescription is already finalized. Saving changes will preserve an immutable revision snapshot and increment the version number.",
+      "editReasonPlaceholder": "Optional reason for revision..."
+    },
+    "fields": {
+      "diagnosis": "Diagnosis",
+      "investigations": "Investigation Recommendations",
+      "showClinicalNotes": "Include clinical notes on prescription",
+      "clinicalNotes": "Clinical notes snapshot",
+      "advice": "Advice",
+      "followUpDate": "Follow-up Date",
+      "followUpInstructions": "Follow-up Instructions",
+      "footerText": "Footer Text",
+      "dose": "Dose",
+      "route": "Route",
+      "frequency": "Frequency",
+      "timing": "Timing",
+      "duration": "Duration",
+      "quantity": "Quantity",
+      "instructions": "Special Instructions"
+    },
+    "templates": {
+      "custom": "Type or choose"
+    },
+    "revisions": {
+      "title": "Revision History"
+    },
+    "preview": {
+      "hint": "A4 print preview with embedded Bangla Unicode typography."
+    },
+    "confirm": {
+      "finalizeTitle": "Finalize Prescription?",
+      "finalizeBody": "Finalizing locks the doctor and chamber header snapshots and records medicine usage. Please confirm you have reviewed all medicines, allergies, and instructions.",
+      "archiveTitle": "Archive Prescription?",
+      "archiveBody": "Archived prescriptions are hidden from the active list but safely preserved for audit and recovery.",
+      "restoreTitle": "Restore Prescription?",
+      "restoreBody": "This prescription will return to the active list with its previous Draft or Finalized status.",
+      "deletePermanentTitle": "Delete Prescription Permanently?",
+      "deletePermanentBody": "Prescription {{rxNo}} and all its medicines and revision history will be permanently removed to free up space. This action cannot be undone."
+    },
+    "messages": {
+      "patientRequired": "Please select a patient before saving.",
+      "draftSaved": "Prescription draft saved.",
+      "finalized": "Prescription finalized.",
+      "duplicated": "Duplicated as a new draft. Please review every medicine before finalizing.",
+      "archived": "Prescription archived.",
+      "restored": "Prescription restored.",
+      "pdfSaved": "Prescription PDF saved successfully.",
+      "deletedPermanent": "Archived prescription permanently deleted."
+    }
+  },
+  "backup": {
+    "title": "Backup & Restore",
+    "subtitle": "Create verified offline SQLite backups of all chamber records and restore safely anytime.",
+    "safetyNotice": "Every restore automatically creates a safety pre-restore backup first and restarts DoctorCare cleanly. Encrypted backups (SQLCipher) are planned for Phase 8.",
+    "stats": {
+      "totalBackups": "Total Backups",
+      "lastBackup": "Last Backup",
+      "never": "Never backed up",
+      "databaseSize": "Live Database Size"
+    },
+    "create": {
+      "title": "Create Local Backup",
+      "folder": "Backup Folder",
+      "notesPlaceholder": "Optional note (e.g. Before month-end)"
+    },
+    "actions": {
+      "createNow": "Create Backup Now",
+      "changeFolder": "Change Folder",
+      "openFolder": "Open Folder",
+      "restoreFromFile": "Restore from File",
+      "verify": "Verify Integrity",
+      "exportCopy": "Export Copy",
+      "restore": "Restore"
+    },
+    "table": {
+      "file": "Backup File",
+      "date": "Created",
+      "type": "Type",
+      "size": "Size",
+      "status": "Status"
+    },
+    "types": {
+      "manual": "Manual",
+      "scheduled": "Scheduled",
+      "preRestore": "Pre-Restore"
+    },
+    "status": {
+      "verified": "Verified",
+      "completed": "Completed",
+      "failed": "Failed",
+      "missing": "Missing"
+    },
+    "empty": {
+      "title": "No backups created yet",
+      "description": "Click \"Create Backup Now\" above to save a verified copy of your chamber database."
+    },
+    "restoreDialog": {
+      "title": "Restore from Backup?",
+      "description": "DoctorCare will save an automatic safety snapshot of your current data, restore \"{{name}}\", and restart immediately."
+    },
+    "deleteDialog": {
+      "title": "Delete Backup File?",
+      "description": "Remove \"{{name}}\" from disk and backup history?"
+    },
+    "messages": {
+      "created": "Backup created & verified: {{name}}",
+      "createFailed": "Failed to create backup.",
+      "verifyOk": "Integrity verified: {{name}}",
+      "verifyFailed": "Backup integrity check failed.",
+      "exported": "Backup copy exported successfully.",
+      "folderUpdated": "Backup folder updated.",
+      "restoreRestarting": "Backup restored! DoctorCare is restarting...",
+      "deleted": "Backup deleted."
+    }
+  },
+  "appointments": {
+    "title": "Appointments",
+    "subtitle": "Manage chamber schedules, upcoming patient visits, and follow-up slots offline.",
+    "bookNew": "Book Appointment",
+    "editTitle": "Edit Appointment",
+    "searchPlaceholder": "Search by patient name, ID, phone, or notes...",
+    "notesPlaceholder": "Optional note (e.g. Follow-up with CBC report)",
+    "deleteTitle": "Delete Appointment?",
+    "deleteDescription": "Remove this appointment for \"{{name}}\"?",
+    "stats": {
+      "today": "Today",
+      "upcoming": "Upcoming Scheduled",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "filters": {
+      "allDates": "All Dates",
+      "today": "Today Only",
+      "upcoming": "Upcoming"
+    },
+    "status": {
+      "scheduled": "Scheduled",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "table": {
+      "dateTime": "Date & Time",
+      "patient": "Patient",
+      "phone": "Phone",
+      "notes": "Notes"
+    },
+    "actions": {
+      "startConsultation": "Start Consultation",
+      "markCompleted": "Mark Completed",
+      "markCancelled": "Cancel Appointment"
+    },
+    "empty": {
+      "title": "No appointments found",
+      "description": "Book your first patient appointment to track today’s chamber queue."
+    },
+    "messages": {
+      "selectPatient": "Please select a patient.",
+      "created": "Appointment scheduled.",
+      "updated": "Appointment updated.",
+      "deleted": "Appointment deleted."
+    }
+  },
+  "reports": {
+    "title": "Reports & Analytics",
+    "subtitle": "Offline chamber summary calculated directly from your local SQLite database.",
+    "exportCsv": "Export CSV",
+    "empty": "No records found for the selected period.",
+    "ranges": {
+      "d7": "Last 7 Days",
+      "d30": "Last 30 Days",
+      "d90": "Last 90 Days",
+      "all": "All Time"
+    },
+    "kpi": {
+      "totalPatients": "Total Patients",
+      "new": "new",
+      "consultations": "Consultations",
+      "prescriptions": "Prescriptions",
+      "finalized": "Finalized",
+      "draft": "Draft",
+      "appointments": "Appointments",
+      "activeMedicines": "Active Medicines"
+    },
+    "sections": {
+      "gender": "Patient Gender Breakdown",
+      "rxStatus": "Prescription Status",
+      "topMedicines": "Top Prescribed Medicines",
+      "dailyActivity": "Daily Activity"
+    },
+    "table": {
+      "date": "Date"
+    }
+  },
+  "security": {
+    "lockScreen": {
+      "subtitle": "Enter your PIN to unlock DoctorCare",
+      "placeholder": "Enter PIN",
+      "unlock": "Unlock",
+      "footer": "Offline App Lock protected with salted scrypt hashing."
+    },
+    "settings": {
+      "title": "App Lock & PIN Security",
+      "subtitle": "Protect chamber patient records with a startup PIN and automatic idle lock.",
+      "enabled": "PIN Lock Active",
+      "disabled": "Not Enabled",
+      "lockNow": "Lock Now",
+      "currentPin": "Current PIN",
+      "setPin": "New PIN (4–8 digits)",
+      "newPin": "New PIN",
+      "confirmPin": "Confirm PIN",
+      "autoLock": "Auto-lock after inactivity",
+      "never": "Never (Startup only)",
+      "enableBtn": "Enable PIN Lock",
+      "changePinBtn": "Update PIN",
+      "disableBtn": "Disable PIN Lock",
+      "encryptionNote": "PINs are hashed with salted scrypt (never stored as plain text). Full SQLite file encryption (SQLCipher) requires a separate native rebuild."
+    },
+    "errors": {
+      "pinFormat": "PIN must be 4 to 8 digits.",
+      "pinMismatch": "PINs do not match.",
+      "wrongPin": "Incorrect PIN. Please try again."
+    },
+    "messages": {
+      "pinSaved": "App Lock PIN saved.",
+      "pinDisabled": "App Lock disabled.",
+      "autoLockSaved": "Auto-lock timeout updated."
+    }
+  }
+}

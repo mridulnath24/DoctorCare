@@ -1,0 +1,704 @@
+{
+  "app": {
+    "name": "DoctorCare",
+    "subtitle": "অফলাইন চেম্বার ব্যবস্থাপনা",
+    "offlineReady": "অফলাইনে প্রস্তুত",
+    "dbConnected": "লোকাল SQLite সংযুক্ত",
+    "dbUnavailable": "ডেস্কটপ ব্রিজ পাওয়া যায়নি"
+  },
+  "nav": {
+    "dashboard": "ড্যাশবোর্ড",
+    "patients": "রোগী তালিকা",
+    "newConsultation": "নতুন পরামর্শ",
+    "prescriptions": "প্রেসক্রিপশন",
+    "medicines": "ওষুধের তালিকা",
+    "appointments": "অ্যাপয়েন্টমেন্ট",
+    "reports": "রিপোর্ট",
+    "backup": "ব্যাকআপ ও সিঙ্ক",
+    "settings": "সেটিংস",
+    "consultationHistory": "পরামর্শের ইতিহাস"
+  },
+  "header": {
+    "searchPlaceholder": "নাম, আইডি বা ফোন নম্বর দিয়ে রোগী খুঁজুন...",
+    "notifications": "নোটিফিকেশন",
+    "noNotifications": "এই মুহূর্তে কোনো সতর্কতা নেই।",
+    "themeLight": "লাইট",
+    "themeDark": "ডার্ক",
+    "doctorAccount": "চেম্বার চিকিৎসক"
+  },
+  "common": {
+    "save": "সংরক্ষণ করুন",
+    "cancel": "বাতিল",
+    "edit": "সম্পাদনা",
+    "view": "দেখুন",
+    "archive": "আর্কাইভ করুন",
+    "restore": "পুনরুদ্ধার করুন",
+    "close": "বন্ধ করুন",
+    "confirm": "নিশ্চিত করুন",
+    "loading": "লোড হচ্ছে...",
+    "retry": "আবার চেষ্টা করুন",
+    "back": "ফিরে যান",
+    "actions": "অ্যাকশন",
+    "all": "সব",
+    "optional": "ঐচ্ছিক",
+    "noneRecorded": "কিছু লিপিবদ্ধ নেই",
+    "years": "বছর",
+    "visits": "ভিজিট",
+    "date": "তারিখ",
+    "status": "অবস্থা",
+    "active": "সক্রিয়",
+    "archived": "আর্কাইভড",
+    "male": "পুরুষ",
+    "female": "মহিলা",
+    "other": "অন্যান্য",
+    "change": "পরিবর্তন করুন"
+  },
+  "dashboard": {
+    "title": "চেম্বার সারসংক্ষেপ",
+    "subtitle": "আপনার লোকাল রোগী ডাটাবেস থেকে রিয়েল-টাইম পরিসংখ্যান।",
+    "totalPatients": "মোট রোগী",
+    "todayPatients": "আজকের নতুন রোগী",
+    "todayConsultations": "আজকের পরামর্শ",
+    "monthConsultations": "এই মাসের ভিজিট",
+    "totalPrescriptions": "মোট প্রেসক্রিপশন",
+    "upcomingAppointments": "আসন্ন অ্যাপয়েন্টমেন্ট",
+    "quickActions": "দ্রুত কাজ",
+    "registerPatient": "নতুন রোগী নিবন্ধন",
+    "startConsultation": "পরামর্শ শুরু করুন",
+    "searchPatient": "রোগী খুঁজুন",
+    "createPrescription": "প্রেসক্রিপশন তৈরি",
+    "recentPatients": "সাম্প্রতিক রোগী",
+    "recentConsultations": "সাম্প্রতিক পরামর্শ",
+    "noRecentPatients": "এখনো কোনো রোগী নিবন্ধিত হয়নি। শুরু করতে প্রথম রোগী যোগ করুন।",
+    "noRecentConsultations": "এখনো কোনো পরামর্শ লিপিবদ্ধ হয়নি।"
+  },
+  "patients": {
+    "title": "রোগী তালিকা",
+    "subtitle": "চেম্বারের রোগীদের তথ্য নিরাপদে অফলাইনে সংরক্ষণ করুন।",
+    "registerNew": "নতুন রোগী নিবন্ধন",
+    "editPatient": "রোগীর তথ্য সম্পাদনা",
+    "searchPlaceholder": "নাম, বাংলা নাম, আইডি বা ফোন নম্বর লিখুন...",
+    "filterGender": "লিঙ্গ",
+    "sortBy": "সাজান",
+    "sortRecent": "সর্বশেষ",
+    "sortName": "নাম (A–Z)",
+    "sortCode": "রোগী আইডি",
+    "showArchived": "আর্কাইভ দেখান",
+    "emptyTitle": "কোনো রোগী পাওয়া যায়নি",
+    "emptyDescription": "নতুন রোগী নিবন্ধন করুন অথবা অনুসন্ধান পরিবর্তন করুন।",
+    "totalCount": "{{count}} জন রোগী",
+    "patientId": "রোগী আইডি",
+    "fullName": "পূর্ণ নাম (ইংরেজি)",
+    "banglaName": "বাংলা নাম",
+    "ageYears": "বয়স (বছর)",
+    "dateOfBirth": "জন্ম তারিখ",
+    "gender": "লিঙ্গ",
+    "phone": "ফোন নম্বর",
+    "altPhone": "বিকল্প ফোন",
+    "address": "ঠিকানা",
+    "bloodGroup": "রক্তের গ্রুপ",
+    "emergencyContact": "জরুরি যোগাযোগ",
+    "knownAllergies": "পরিচিত অ্যালার্জি",
+    "chronicConditions": "দীর্ঘমেয়াদি রোগ",
+    "notes": "ক্লিনিক্যাল / চেম্বার নোট",
+    "registeredAt": "নিবন্ধনের তারিখ",
+    "lastVisit": "সর্বশেষ ভিজিট",
+    "duplicateTitle": "সম্ভাব্য ডুপ্লিকেট রোগী পাওয়া গেছে",
+    "duplicateDescription": "আপনার দেওয়া ফোন নম্বর বা নামের সাথে পূর্বের একটি রেকর্ড মিলে গেছে। নতুন রোগী যোগ করার আগে যাচাই করুন। DoctorCare স্বয়ংক্রিয়ভাবে রেকর্ড মার্জ করে না।",
+    "registerAnyway": "নতুন রোগী হিসেবেই নিবন্ধন করুন",
+    "reviewExisting": "বিদ্যমান রেকর্ড খুলুন",
+    "archiveTitle": "রোগীর রেকর্ড আর্কাইভ করবেন?",
+    "archiveDescription": "{{name}} সক্রিয় তালিকা থেকে সরে যাবে, কিন্তু কোনো চিকিৎসার ইতিহাস মুছে যাবে না। আপনি যেকোনো সময় এটি পুনরুদ্ধার করতে পারবেন।",
+    "restoreSuccess": "রোগী সক্রিয় তালিকায় পুনরুদ্ধার হয়েছে।",
+    "archiveSuccess": "রোগী নিরাপদে আর্কাইভ হয়েছে।",
+    "createSuccess": "নতুন রোগী সফলভাবে নিবন্ধিত হয়েছে।",
+    "updateSuccess": "রোগীর তথ্য হালনাগাদ হয়েছে।",
+    "personalInfo": "ব্যক্তিগত তথ্য",
+    "medicalAlerts": "চিকিৎসা সতর্কতা ও রোগ",
+    "visitHistory": "ভিজিট ইতিহাস",
+    "addVisitNote": "দ্রুত ভিজিট যোগ করুন",
+    "noVisitsTitle": "এখনো কোনো ভিজিট নেই",
+    "noVisitsDesc": "এই রোগীর সাথে যুক্ত সব পরামর্শ এখানে তারিখ অনুযায়ী দেখা যাবে।",
+    "prescriptionsTab": "প্রেসক্রিপশন",
+    "noPrescriptionsYet": "প্রেসক্রিপশন বিল্ডার Phase 5-এ যুক্ত হবে। সংরক্ষিত প্রেসক্রিপশন এখানে দেখা যাবে।",
+    "validationAgeOrDob": "বয়স অথবা জন্ম তারিখ যেকোনো একটি দিন।",
+    "validationRequired": "এই ঘরটি পূরণ করা আবশ্যক।",
+    "reasonPhone": "ফোন নম্বর মিলেছে",
+    "reasonName": "নাম মিলেছে",
+    "reasonBoth": "নাম ও ফোন নম্বর মিলেছে"
+  },
+  "visit": {
+    "modalTitle": "পরামর্শ ভিজিট লিপিবদ্ধ করুন",
+    "chiefComplaints": "প্রধান সমস্যা",
+    "bloodPressure": "রক্তচাপ (mmHg)",
+    "pulse": "পালস (bpm)",
+    "temperatureF": "তাপমাত্রা (°F)",
+    "weightKg": "ওজন (কেজি)",
+    "heightCm": "উচ্চতা (সেমি)",
+    "diagnosis": "রোগ নির্ণয় (Diagnosis)",
+    "notes": "চিকিৎসকের নোট",
+    "followUpDate": "পরবর্তী সাক্ষাতের তারিখ",
+    "savedSuccess": "ভিজিট সফলভাবে সংরক্ষিত হয়েছে।",
+    "bmiLabel": "BMI"
+  },
+  "planned": {
+    "phaseBadge": "Phase {{phase}}-এ পরিকল্পিত",
+    "description": "এই মডিউলটি ডাটাবেস স্কিমা ও নেভিগেশনে প্রস্তুত রাখা হয়েছে। পরবর্তী মাইলস্টোনে এটি সম্পূর্ণরূপে তৈরি ও পরীক্ষা করা হবে।",
+    "goToPatients": "রোগী তালিকায় যান",
+    "goToDashboard": "ড্যাশবোর্ডে ফিরুন"
+  },
+  "settings": {
+    "title": "সেটিংস ও প্রোফাইল",
+    "subtitle": "চিকিৎসকের তথ্য, চেম্বারের ঠিকানা, প্রেসক্রিপশন লেআউট এবং অ্যাপের পছন্দ নির্ধারণ করুন।",
+    "tabs": {
+      "doctor": "চিকিৎসকের প্রোফাইল",
+      "chamber": "চেম্বার প্রোফাইল",
+      "prescription": "প্রেসক্রিপশন পছন্দ",
+      "app": "অ্যাপ সেটিংস"
+    },
+    "doctor": {
+      "heading": "চিকিৎসকের প্রোফাইল",
+      "description": "এই তথ্যগুলো প্রিন্ট করা প্রেসক্রিপশনের শীর্ষে দেখা যাবে।",
+      "fullName": "চিকিৎসকের পূর্ণ নাম (ইংরেজি)",
+      "banglaName": "চিকিৎসকের নাম (বাংলা)",
+      "qualifications": "শিক্ষাগত যোগ্যতা / ডিগ্রি",
+      "specialty": "বিশেষজ্ঞতা",
+      "bmdcRegNo": "বিএমডিসি নিবন্ধন নম্বর",
+      "designation": "পদবি",
+      "phone": "যোগাযোগের ফোন নম্বর",
+      "signatureLabel": "স্বাক্ষরের নিচের লেখা",
+      "profilePhoto": "প্রোফাইল ছবি",
+      "uploadPhoto": "ছবি আপলোড করুন",
+      "removePhoto": "ছবি মুছুন",
+      "photoHint": "PNG, JPEG অথবা WebP (সর্বোচ্চ ৫০০ KB)।",
+      "saveSuccess": "চিকিৎসকের প্রোফাইল সফলভাবে সংরক্ষিত হয়েছে।"
+    },
+    "chamber": {
+      "heading": "চেম্বার প্রোফাইল",
+      "description": "প্রেসক্রিপশনে দেখানোর জন্য আপনার চেম্বারের তথ্য।",
+      "chamberName": "চেম্বারের নাম (ইংরেজি)",
+      "banglaChamberName": "চেম্বারের নাম (বাংলা)",
+      "address": "চেম্বারের ঠিকানা (ইংরেজি)",
+      "banglaAddress": "চেম্বারের ঠিকানা (বাংলা)",
+      "phone": "ফোন নম্বর",
+      "altPhone": "বিকল্প ফোন নম্বর",
+      "visitingHours": "রোগী দেখার সময়",
+      "logo": "চেম্বারের লোগো",
+      "uploadLogo": "লোগো আপলোড করুন",
+      "removeLogo": "লোগো মুছুন",
+      "logoHint": "PNG, JPEG অথবা WebP (সর্বোচ্চ ৫০০ KB)।",
+      "saveSuccess": "চেম্বারের তথ্য সফলভাবে সংরক্ষিত হয়েছে।"
+    },
+    "prescription": {
+      "heading": "প্রেসক্রিপশন পছন্দ",
+      "description": "প্রেসক্রিপশন প্রিন্ট ও PDF এক্সপোর্টের ডিফল্ট সেটিংস।",
+      "defaultLanguage": "ডিফল্ট প্রেসক্রিপশন ভাষা",
+      "paperSize": "কাগজের আকার",
+      "paperA4Only": "A4 (২১০ × ২৯৭ মিমি)",
+      "showDoctorPhoto": "প্রেসক্রিপশনে চিকিৎসকের ছবি দেখান",
+      "showChamberLogo": "প্রেসক্রিপশনে চেম্বারের লোগো দেখান",
+      "showBmdcRegNo": "বিএমডিসি নিবন্ধন নম্বর দেখান",
+      "footerText": "প্রেসক্রিপশন ফুটার লেখা",
+      "signatureAreaText": "চিকিৎসকের স্বাক্ষর অংশের লেবেল",
+      "saveSuccess": "প্রেসক্রিপশন পছন্দ সংরক্ষিত হয়েছে।"
+    },
+    "app": {
+      "heading": "অ্যাপ সেটিংস",
+      "description": "অ্যাপের ভাষা, থিম, লক কনফিগারেশন এবং ডাটাবেস তথ্য।",
+      "language": "অ্যাপের ভাষা",
+      "theme": "থিম",
+      "lockHeading": "অ্যাপ লক (শুধুমাত্র কনফিগারেশন)",
+      "lockNote": "এই সেটিং এখন লোকাল ডাটাবেসে সংরক্ষিত থাকে। পিন/পাসওয়ার্ড এনফোর্সমেন্ট Phase 8-এ চালু হবে।",
+      "lockEnabled": "নিষ্ক্রিয় থাকলে অ্যাপ লক চালু করুন (পরিকল্পিত)",
+      "lockTimeout": "লক টাইমআউট (মিনিট)",
+      "dbStatus": "লোকাল ডাটাবেস অবস্থা",
+      "dbConnected": "সংযুক্ত (SQLite WAL)",
+      "dbMigrations": "প্রয়োগকৃত মাইগ্রেশন",
+      "dbEncryption": "ডাটাবেস এনক্রিপশন",
+      "encryptionPlanned": "এখনো চালু হয়নি (Phase 8-এ পরিকল্পিত)",
+      "backupLocation": "ব্যাকআপ ফোল্ডার (প্লেসহোল্ডার)",
+      "backupHint": "এই ফোল্ডারে স্বয়ংক্রিয় ব্যাকআপ Phase 6-এ চালু হবে।",
+      "saveSuccess": "অ্যাপ সেটিংস সংরক্ষিত হয়েছে।"
+    }
+  },
+  "consultation": {
+    "newTitle": "নতুন পরামর্শ",
+    "editTitle": "পরামর্শ সম্পাদনা",
+    "historyTitle": "পরামর্শের ইতিহাস",
+    "historySubtitle": "রোগীর নাম, ভিজিট আইডি বা তারিখ অনুযায়ী পরামর্শ খুঁজুন, দেখুন ও আর্কাইভ করুন।",
+    "detailTitle": "পরামর্শের বিবরণ",
+    "selectPatient": "রোগী নির্বাচন করুন",
+    "selectPatientPlaceholder": "নাম, আইডি বা ফোন নম্বর দিয়ে রোগী খুঁজুন...",
+    "noPatientSelected": "পরামর্শ শুরু করতে একজন বিদ্যমান রোগী নির্বাচন করুন।",
+    "changePatient": "রোগী পরিবর্তন",
+    "clinicalSafetyNotice": "এটি কেবল ডকুমেন্টেশন সহায়তা। DoctorCare স্বয়ংক্রিয়ভাবে রোগ নির্ণয় বা ওষুধ নির্ধারণ করে না।",
+    "types": {
+      "new_visit": "নতুন ভিজিট",
+      "follow_up": "ফলো-আপ",
+      "emergency": "জরুরি",
+      "review": "রিপোর্ট রিভিউ"
+    },
+    "status": {
+      "draft": "খসড়া",
+      "finalized": "চূড়ান্ত"
+    },
+    "sections": {
+      "visit": "ভিজিট তথ্য",
+      "complaints": "প্রধান সমস্যা",
+      "history": "ইতিহাস",
+      "vitals": "ভাইটাল সাইনস",
+      "exam": "শারীরিক পরীক্ষা",
+      "assessment": "মূল্যায়ন ও রোগ নির্ণয়",
+      "plan": "পরিকল্পনা ও ফলো-আপ"
+    },
+    "fields": {
+      "visitId": "ভিজিট আইডি",
+      "visitDate": "তারিখ ও সময়",
+      "consultationType": "পরামর্শের ধরন",
+      "complaint": "সমস্যা",
+      "duration": "সময়কাল",
+      "addComplaint": "সমস্যা যোগ করুন",
+      "presentIllnessHistory": "বর্তমান অসুস্থতার ইতিহাস",
+      "relevantMedicalHistory": "প্রাসঙ্গিক চিকিৎসা ইতিহাস",
+      "previousDiseases": "পূর্বের রোগসমূহ",
+      "currentMedications": "বর্তমানে চলমান ওষুধ",
+      "knownAllergies": "পরিচিত অ্যালার্জি",
+      "familyHistory": "পারিবারিক ইতিহাস",
+      "personalHistory": "ব্যক্তিগত ইতিহাস",
+      "bpSystolic": "সিস্টোলিক রক্তচাপ (mmHg)",
+      "bpDiastolic": "ডায়াস্টোলিক রক্তচাপ (mmHg)",
+      "pulse": "পালস (bpm)",
+      "temperatureF": "তাপমাত্রা (°F)",
+      "respiratoryRate": "শ্বাস-প্রশ্বাসের হার (/মিনিট)",
+      "oxygenSaturation": "SpO2 (%)",
+      "weightKg": "ওজন (কেজি)",
+      "heightCm": "উচ্চতা (সেমি)",
+      "bmi": "BMI (স্বয়ংক্রিয়)",
+      "generalExamination": "সাধারণ পরীক্ষা",
+      "systemicExamination": "সিস্টেমিক পরীক্ষা",
+      "clinicalExamination": "প্রাসঙ্গিক পর্যবেক্ষণ",
+      "diagnosis": "রোগ নির্ণয় (Diagnosis)",
+      "additionalDiagnosis": "অতিরিক্ত রোগ নির্ণয়",
+      "investigationAdvice": "পরীক্ষা-নিরীক্ষার পরামর্শ",
+      "doctorNotes": "চিকিৎসকের ক্লিনিক্যাল নোট",
+      "treatmentPlan": "চিকিৎসা পরিকল্পনা",
+      "nonMedicationAdvice": "ওষুধ-বিহীন পরামর্শ",
+      "followUpDate": "ফলো-আপ তারিখ",
+      "followUpInstructions": "ফলো-আপ নির্দেশনা",
+      "editReason": "সম্পাদনার কারণ (রিভিশন ইতিহাসে সংরক্ষিত হবে)"
+    },
+    "actions": {
+      "saveDraft": "খসড়া সংরক্ষণ",
+      "finalize": "চূড়ান্ত ও সংরক্ষণ করুন",
+      "updateConsultation": "নতুন রিভিশন সংরক্ষণ",
+      "viewHistory": "পরামর্শের ইতিহাস",
+      "startFull": "পূর্ণ পরামর্শ শুরু করুন",
+      "openReadOnly": "রিড-অনলি খুলুন"
+    },
+    "confirmFinalize": {
+      "title": "পরামর্শ চূড়ান্ত করবেন?",
+      "description": "দয়া করে নিশ্চিত করুন যে আপনি সব তথ্য যাচাই করেছেন। প্রয়োজনে পরবর্তীতে রিভিশনসহ সম্পাদনা করতে পারবেন।",
+      "confirm": "নিশ্চিত ও চূড়ান্ত করুন"
+    },
+    "archive": {
+      "title": "পরামর্শ আর্কাইভ করবেন?",
+      "description": "{{visitCode}} সক্রিয় তালিকা থেকে সরে যাবে, তবে কোনো ইতিহাস মুছে যাবে না।"
+    },
+    "previousVisits": {
+      "title": "পূর্ববর্তী ভিজিট (ঐতিহাসিক)",
+      "badge": "রিড-অনলি রেফারেন্স",
+      "empty": "এই রোগীর পূর্ববর্তী কোনো পরামর্শ পাওয়া যায়নি।",
+      "prescriptionsNote": "Phase 5-এর পর প্রেসক্রিপশন এখানে দেখা যাবে।"
+    },
+    "revisions": {
+      "title": "রিভিশন ইতিহাস",
+      "current": "বর্তমান সংস্করণ v{{version}}",
+      "previous": "পূর্ববর্তী সংস্করণ v{{version}}",
+      "empty": "এখনো কোনো পূর্ববর্তী সম্পাদনা নেই।"
+    },
+    "filters": {
+      "searchPlaceholder": "রোগীর নাম, আইডি, ফোন বা ভিজিট আইডি লিখুন...",
+      "dateFrom": "শুরুর তারিখ",
+      "dateTo": "শেষ তারিখ",
+      "allStatuses": "সব অবস্থা"
+    },
+    "messages": {
+      "createdDraft": "পরামর্শের খসড়া সংরক্ষিত হয়েছে।",
+      "createdFinalized": "পরামর্শ চূড়ান্ত ও সংরক্ষিত হয়েছে।",
+      "updated": "পরামর্শ হালনাগাদ হয়েছে (নতুন রিভিশন সংরক্ষিত)।",
+      "archived": "পরামর্শ নিরাপদে আর্কাইভ হয়েছে।",
+      "restored": "পরামর্শ পুনরুদ্ধার হয়েছে।"
+    }
+  },
+  "medicines": {
+    "title": "ওষুধের তালিকা",
+    "subtitle": "আপনার চেম্বারের বিশ্বস্ত ওষুধের তালিকা অফলাইনে সংরক্ষণ করুন। ইমপোর্ট করা তথ্য স্পষ্টভাবে চিহ্নিত থাকে।",
+    "addNew": "ওষুধ যোগ করুন",
+    "editTitle": "ওষুধ সম্পাদনা",
+    "viewTitle": "ওষুধের বিবরণ",
+    "searchPlaceholder": "ব্র্যান্ড নাম, বাংলা নাম, জেনেরিক, মাত্রা বা কোম্পানি দিয়ে খুঁজুন...",
+    "favoritesOnly": "শুধু পছন্দের তালিকা",
+    "emptyTitle": "কোনো ওষুধ পাওয়া যায়নি",
+    "emptyDescription": "নতুন ওষুধ যোগ করুন অথবা যাচাইকৃত UTF-8 CSV ফাইল ইমপোর্ট করুন।",
+    "unverifiedNotice": "DoctorCare কোনো অনুমানভিত্তিক ওষুধের তালিকা সরবরাহ করে না। প্রেসক্রিপশনে ব্যবহারের আগে তথ্য যাচাই করুন।",
+    "fields": {
+      "brandName": "ব্র্যান্ড নাম (ইংরেজি)",
+      "banglaBrandName": "ব্র্যান্ড নাম (বাংলা)",
+      "genericName": "জেনেরিক নাম",
+      "strength": "মাত্রা (Strength)",
+      "dosageForm": "ডোজের ধরন (Form)",
+      "manufacturer": "প্রস্তুতকারক কোম্পানি",
+      "category": "থেরাপিউটিক ক্যাটাগরি",
+      "route": "ব্যবহারের পথ (Route)",
+      "packSize": "প্যাক সাইজ",
+      "defaultInstructions": "ডিফল্ট সেবনবিধি",
+      "source": "তথ্যের উৎস",
+      "sourceName": "উৎসের নাম",
+      "verificationStatus": "যাচাই অবস্থা"
+    },
+    "sources": {
+      "all": "সব উৎস",
+      "custom": "কাস্টম (চিকিৎসক)",
+      "imported": "ইমপোর্ট করা (CSV)",
+      "starter": "স্টার্টার"
+    },
+    "verification": {
+      "unverified": "অযাচাইকৃত",
+      "doctor_verified": "চিকিৎসক যাচাইকৃত",
+      "imported_unverified": "ইমপোর্ট করা · অযাচাইকৃত"
+    },
+    "filters": {
+      "dosageForm": "ডোজের ধরন",
+      "manufacturer": "কোম্পানি",
+      "category": "ক্যাটাগরি",
+      "allForms": "সব ধরন",
+      "allManufacturers": "সব কোম্পানি",
+      "allCategories": "সব ক্যাটাগরি"
+    },
+    "csv": {
+      "template": "CSV টেমপ্লেট",
+      "import": "CSV ইমপোর্ট",
+      "export": "CSV এক্সপোর্ট",
+      "exportAll": "সব এক্সপোর্ট",
+      "exportCustom": "কাস্টম এক্সপোর্ট",
+      "exportFavorites": "পছন্দের এক্সপোর্ট",
+      "importTitle": "UTF-8 CSV থেকে ওষুধ ইমপোর্ট করুন",
+      "sourceNameLabel": "তথ্যের উৎসের নাম",
+      "sourceNamePlaceholder": "যেমন: চেম্বার মাস্টার লিস্ট ২০২৬",
+      "chooseFile": "CSV ফাইল নির্বাচন করুন",
+      "skipDuplicates": "ডুপ্লিকেট সারি বাদ দিন (সুপারিশকৃত)",
+      "previewSummary": "মোট: {{total}} · বৈধ: {{valid}} · ডুপ্লিকেট: {{duplicates}} · ত্রুটি: {{errors}}",
+      "confirmImport": "{{count}} টি ওষুধ ইমপোর্ট করুন",
+      "importDone": "{{imported}} টি ওষুধ ইমপোর্ট হয়েছে। বাদ দেওয়া ডুপ্লিকেট: {{skipped}}। ত্রুটি: {{errors}}।",
+      "missingBrandColumn": "CSV ফাইলে আবশ্যক 'brand_name' কলামটি নেই।"
+    },
+    "duplicate": {
+      "title": "সম্ভাব্য ডুপ্লিকেট ওষুধ পাওয়া গেছে",
+      "description": "একই ব্র্যান্ড, মাত্রা ও ধরনের ওষুধ তালিকায় আগে থেকেই আছে। DoctorCare স্বয়ংক্রিয়ভাবে মার্জ করে না।",
+      "addAnyway": "আলাদাভাবে যোগ করুন"
+    },
+    "archive": {
+      "title": "ওষুধ আর্কাইভ করবেন?",
+      "description": "{{name}} সক্রিয় তালিকা থেকে সরে যাবে, তবে পূর্ববর্তী প্রেসক্রিপশনে কোনো পরিবর্তন হবে না।"
+    },
+    "selector": {
+      "placeholder": "ওষুধ খুঁজুন...",
+      "recentlyUsed": "সম্প্রতি ব্যবহৃত",
+      "favorites": "পছন্দের তালিকা",
+      "noMatches": "কোনো ওষুধ পাওয়া যায়নি।"
+    },
+    "messages": {
+      "created": "ওষুধ তালিকায় যোগ হয়েছে।",
+      "updated": "ওষুধের তথ্য হালনাগাদ হয়েছে।",
+      "archived": "ওষুধ নিরাপদে আর্কাইভ হয়েছে।",
+      "restored": "ওষুধ পুনরুদ্ধার হয়েছে।"
+    }
+  },
+  "prescriptions": {
+    "title": "প্রেসক্রিপশনসমূহ",
+    "subtitle": "{{count}} টি প্রেসক্রিপশন সংরক্ষিত",
+    "status": {
+      "all": "সব অবস্থা",
+      "draft": "খসড়া",
+      "finalized": "চূড়ান্ত",
+      "archived": "আর্কাইভকৃত"
+    },
+    "badges": {
+      "standalone": "স্বতন্ত্র",
+      "custom": "কাস্টম",
+      "catalog": "লাইব্রেরি"
+    },
+    "actions": {
+      "new": "নতুন প্রেসক্রিপশন",
+      "preview": "প্রিভিউ",
+      "duplicate": "খসড়া হিসেবে কপি",
+      "saveDraft": "খসড়া সংরক্ষণ",
+      "saveRevision": "সংশোধন সংরক্ষণ",
+      "saveAndPreview": "সংরক্ষণ ও প্রিভিউ",
+      "finalize": "প্রেসক্রিপশন চূড়ান্ত করুন",
+      "returnToEditor": "এডিটরে ফিরুন",
+      "savePdf": "PDF সংরক্ষণ",
+      "print": "প্রিন্ট",
+      "deletePermanent": "স্থায়ীভাবে মুছুন"
+    },
+    "filters": {
+      "searchPlaceholder": "রোগীর নাম, আইডি বা প্রেসক্রিপশন নং দিয়ে খুঁজুন...",
+      "dateFrom": "শুরুর তারিখ",
+      "dateTo": "শেষ তারিখ"
+    },
+    "table": {
+      "code": "প্রেসক্রিপশন নং",
+      "patient": "রোগী",
+      "date": "তারিখ",
+      "medicines": "ওষুধ",
+      "status": "অবস্থা"
+    },
+    "empty": {
+      "title": "কোনো প্রেসক্রিপশন পাওয়া যায়নি",
+      "description": "এখান থেকে অথবা কোনো কনসালটেশন থেকে নতুন প্রেসক্রিপশন তৈরি করুন।"
+    },
+    "editor": {
+      "newTitle": "নতুন প্রেসক্রিপশন",
+      "subtitle": "মাত্রা টেমপ্লেটগুলো শুধুমাত্র সম্পাদনাযোগ্য সহায়িকা। চূড়ান্ত করার আগে সর্বদা যাচাই করুন।",
+      "selectPatient": "একজন রোগী নির্বাচন করুন",
+      "linkedConsultation": "কনসালটেশন:",
+      "noConsultation": "কনসালটেশন ছাড়াই (স্বতন্ত্র)",
+      "addMedicine": "ওষুধের লাইব্রেরি থেকে যোগ করুন",
+      "addCustom": "কাস্টম ওষুধ যোগ",
+      "customEntryNote": "কাস্টম ওষুধ স্পষ্টভাবে চিহ্নিত থাকে এবং লাইব্রেরি থেকে আলাদা থাকে।",
+      "brandNamePlaceholder": "ওষুধ / ব্র্যান্ড নাম *",
+      "addCustomRow": "কাস্টম সারি যোগ করুন",
+      "safetyNote": "ফ্রিকোয়েন্সি, সময় এবং রুট টেমপ্লেট শুধুমাত্র দ্রুত লেখার জন্য। DoctorCare স্বয়ংক্রিয়ভাবে ডোজ নির্ধারণ বা ড্রাগ ইন্টারঅ্যাকশন পরীক্ষা করে না।",
+      "emptyMedicines": "এখনও কোনো ওষুধ যোগ করা হয়নি। লাইব্রেরি থেকে নির্বাচন করুন বা কাস্টম যোগ করুন।",
+      "instructionsPlaceholder": "বিশেষ নির্দেশনা (বাংলা বা ইংরেজি)",
+      "moveUp": "উপরে নিন",
+      "moveDown": "নিচে নিন",
+      "revisionNotice": "এই প্রেসক্রিপশনটি ইতিমধ্যে চূড়ান্ত। পরিবর্তন সংরক্ষণ করলে পূর্বের অবস্থার একটি অপরিবর্তনীয় রিভিশন সংরক্ষিত হবে।",
+      "editReasonPlaceholder": "সংশোধনের কারণ (ঐচ্ছিক)..."
+    },
+    "fields": {
+      "diagnosis": "রোগ নির্ণয়",
+      "investigations": "পরীক্ষা-নিরীক্ষার পরামর্শ",
+      "showClinicalNotes": "প্রেসক্রিপশনে ক্লিনিক্যাল নোট দেখান",
+      "clinicalNotes": "ক্লিনিক্যাল নোট",
+      "advice": "পরামর্শ",
+      "followUpDate": "পরবর্তী সাক্ষাতের তারিখ",
+      "followUpInstructions": "পরবর্তী সাক্ষাতের নির্দেশনা",
+      "footerText": "ফুটার লেখা",
+      "dose": "ডোজ",
+      "route": "রুট",
+      "frequency": "ফ্রিকোয়েন্সি",
+      "timing": "সময়",
+      "duration": "মেয়াদ",
+      "quantity": "পরিমাণ",
+      "instructions": "বিশেষ নির্দেশনা"
+    },
+    "templates": {
+      "custom": "লিখুন বা নির্বাচন করুন"
+    },
+    "revisions": {
+      "title": "সংশোধনের ইতিহাস"
+    },
+    "preview": {
+      "hint": "এম্বেডেড বাংলা ইউনিকোড ফন্টসহ A4 প্রিন্ট প্রিভিউ।"
+    },
+    "confirm": {
+      "finalizeTitle": "প্রেসক্রিপশন চূড়ান্ত করবেন?",
+      "finalizeBody": "চূড়ান্ত করলে ডাক্তার ও চেম্বারের হেডার স্ন্যাপশট সংরক্ষিত হবে এবং ওষুধের ব্যবহার রেকর্ড হবে। অনুগ্রহ করে সব ওষুধ, অ্যালার্জি ও নির্দেশনা যাচাই করুন।",
+      "archiveTitle": "প্রেসক্রিপশন আর্কাইভ করবেন?",
+      "archiveBody": "আর্কাইভকৃত প্রেসক্রিপশন সক্রিয় তালিকা থেকে লুকানো থাকবে, তবে নিরাপদে সংরক্ষিত থাকবে।",
+      "restoreTitle": "প্রেসক্রিপশন পুনরুদ্ধার করবেন?",
+      "restoreBody": "প্রেসক্রিপশনটি তার পূর্বের অবস্থায় সক্রিয় তালিকায় ফিরে আসবে।",
+      "deletePermanentTitle": "প্রেসক্রিপশন স্থায়ীভাবে মুছে ফেলবেন?",
+      "deletePermanentBody": "{{rxNo}} নম্বর প্রেসক্রিপশন এবং এর সকল ওষুধ ও রিভিশন ইতিহাস স্থায়ীভাবে মুছে ফেলা হবে (ডাটাবেসে জায়গা বাঁচবে)। এটি আর ফিরিয়ে আনা যাবে না।"
+    },
+    "messages": {
+      "patientRequired": "সংরক্ষণের আগে একজন রোগী নির্বাচন করুন।",
+      "draftSaved": "প্রেসক্রিপশন খসড়া সংরক্ষিত হয়েছে।",
+      "finalized": "প্রেসক্রিপশন চূড়ান্ত হয়েছে।",
+      "duplicated": "নতুন খসড়া হিসেবে কপি হয়েছে। চূড়ান্ত করার আগে প্রতিটি ওষুধ যাচাই করুন।",
+      "archived": "প্রেসক্রিপশন আর্কাইভ হয়েছে।",
+      "restored": "প্রেসক্রিপশন পুনরুদ্ধার হয়েছে।",
+      "pdfSaved": "প্রেসক্রিপশন PDF সফলভাবে সংরক্ষিত হয়েছে।",
+      "deletedPermanent": "আর্কাইভকৃত প্রেসক্রিপশন স্থায়ীভাবে মুছে ফেলা হয়েছে।"
+    }
+  },
+  "backup": {
+    "title": "ব্যাকআপ ও রিস্টোর",
+    "subtitle": "চেম্বারের সব তথ্যের ভেরিফায়েড অফলাইন SQLite ব্যাকআপ নিন এবং প্রয়োজনে নিরাপদে রিস্টোর করুন।",
+    "safetyNotice": "রিস্টোর করার আগে DoctorCare অটোমেটিক একটি সেফটি ব্যাকআপ রাখে এবং কাজ শেষে অ্যাপটি রিস্টার্ট করে। এনক্রিপ্টেড ব্যাকআপ (SQLCipher) Phase 8-এ যুক্ত হবে।",
+    "stats": {
+      "totalBackups": "মোট ব্যাকআপ",
+      "lastBackup": "সর্বশেষ ব্যাকআপ",
+      "never": "এখনো ব্যাকআপ নেওয়া হয়নি",
+      "databaseSize": "ডাটাবেস সাইজ"
+    },
+    "create": {
+      "title": "নতুন লোকাল ব্যাকআপ নিন",
+      "folder": "ব্যাকআপ ফোল্ডার",
+      "notesPlaceholder": "ঐচ্ছিক নোট (যেমন: মাস শেষের ব্যাকআপ)"
+    },
+    "actions": {
+      "createNow": "এখনই ব্যাকআপ নিন",
+      "changeFolder": "ফোল্ডার পরিবর্তন",
+      "openFolder": "ফোল্ডার খুলুন",
+      "restoreFromFile": "ফাইল থেকে রিস্টোর",
+      "verify": "সঠিকতা যাচাই করুন",
+      "exportCopy": "কপি এক্সপোর্ট করুন",
+      "restore": "রিস্টোর করুন"
+    },
+    "table": {
+      "file": "ব্যাকআপ ফাইল",
+      "date": "তারিখ ও সময়",
+      "type": "ধরন",
+      "size": "সাইজ",
+      "status": "অবস্থা"
+    },
+    "types": {
+      "manual": "ম্যানুয়াল",
+      "scheduled": "স্বয়ংক্রিয়",
+      "preRestore": "প্রি-রিস্টোর"
+    },
+    "status": {
+      "verified": "ভেরিফায়েড",
+      "completed": "সম্পন্ন",
+      "failed": "ব্যর্থ",
+      "missing": "পাওয়া যায়নি"
+    },
+    "empty": {
+      "title": "এখনো কোনো ব্যাকআপ নেওয়া হয়নি",
+      "description": "উপরে \"এখনই ব্যাকআপ নিন\" বাটনে ক্লিক করে আপনার চেম্বারের ডেটাবেস নিরাপদে সংরক্ষণ করুন।"
+    },
+    "restoreDialog": {
+      "title": "ব্যাকআপ রিস্টোর করবেন?",
+      "description": "বর্তমান ডেটার একটি অটোমেটিক সেফটি ব্যাকআপ রেখে \"{{name}}\" রিস্টোর করা হবে এবং অ্যাপটি রিস্টার্ট হবে।"
+    },
+    "deleteDialog": {
+      "title": "ব্যাকআপ ফাইল মুছবেন?",
+      "description": "\"{{name}}\" ডিস্ক ও ব্যাকআপ তালিকা থেকে মুছে ফেলতে চান?"
+    },
+    "messages": {
+      "created": "ব্যাকআপ তৈরি ও যাচাই সম্পন্ন: {{name}}",
+      "createFailed": "ব্যাকআপ তৈরি করা যায়নি।",
+      "verifyOk": "ফাইল সম্পূর্ণ ঠিক আছে: {{name}}",
+      "verifyFailed": "ব্যাকআপ ফাইলের সঠিকতা যাচাই ব্যর্থ হয়েছে।",
+      "exported": "ব্যাকআপ কপি সফলভাবে এক্সপোর্ট হয়েছে।",
+      "folderUpdated": "ব্যাকআপ ফোল্ডার আপডেট হয়েছে।",
+      "restoreRestarting": "রিস্টোর সম্পন্ন! DoctorCare রিস্টার্ট হচ্ছে...",
+      "deleted": "ব্যাকআপ মুছে ফেলা হয়েছে।"
+    }
+  },
+  "appointments": {
+    "title": "অ্যাপয়েন্টমেন্ট",
+    "subtitle": "চেম্বারের সিরিয়াল, আসন্ন রোগীর ভিজিট এবং ফলো-আপ সময়সূচি অফলাইনে পরিচালনা করুন।",
+    "bookNew": "নতুন অ্যাপয়েন্টমেন্ট",
+    "editTitle": "অ্যাপয়েন্টমেন্ট সম্পাদনা",
+    "searchPlaceholder": "রোগীর নাম, আইডি, ফোন বা নোট দিয়ে খুঁজুন...",
+    "notesPlaceholder": "ঐচ্ছিক নোট (যেমন: CBC রিপোর্টসহ ফলো-আপ)",
+    "deleteTitle": "অ্যাপয়েন্টমেন্ট মুছবেন?",
+    "deleteDescription": "\"{{name}}\"-এর এই অ্যাপয়েন্টমেন্টটি মুছে ফেলতে চান?",
+    "stats": {
+      "today": "আজকের সিরিয়াল",
+      "upcoming": "আসন্ন নির্ধারিত",
+      "completed": "সম্পন্ন",
+      "cancelled": "বাতিল"
+    },
+    "filters": {
+      "allDates": "সব তারিখ",
+      "today": "শুধু আজ",
+      "upcoming": "আসন্ন"
+    },
+    "status": {
+      "scheduled": "নির্ধারিত",
+      "completed": "সম্পন্ন",
+      "cancelled": "বাতিল"
+    },
+    "table": {
+      "dateTime": "তারিখ ও সময়",
+      "patient": "রোগী",
+      "phone": "মোবাইল",
+      "notes": "নোট"
+    },
+    "actions": {
+      "startConsultation": "পরামর্শ শুরু করুন",
+      "markCompleted": "সম্পন্ন হিসেবে চিহ্নিত করুন",
+      "markCancelled": "বাতিল করুন"
+    },
+    "empty": {
+      "title": "কোনো অ্যাপয়েন্টমেন্ট পাওয়া যায়নি",
+      "description": "চেম্বারের সিরিয়াল ট্র্যাক করতে প্রথম অ্যাপয়েন্টমেন্টটি যোগ করুন।"
+    },
+    "messages": {
+      "selectPatient": "অনুগ্রহ করে একজন রোগী সিলেক্ট করুন।",
+      "created": "অ্যাপয়েন্টমেন্ট নির্ধারণ করা হয়েছে।",
+      "updated": "অ্যাপয়েন্টমেন্ট আপডেট হয়েছে।",
+      "deleted": "অ্যাপয়েন্টমেন্ট মুছে ফেলা হয়েছে।"
+    }
+  },
+  "reports": {
+    "title": "রিপোর্ট ও বিশ্লেষণ",
+    "subtitle": "আপনার লোকাল SQLite ডাটাবেস থেকে তৈরি চেম্বারের সারসংক্ষেপ।",
+    "exportCsv": "CSV এক্সপোর্ট",
+    "empty": "এই সময়সীমায় কোনো তথ্য পাওয়া যায়নি।",
+    "ranges": {
+      "d7": "গত ৭ দিন",
+      "d30": "গত ৩০ দিন",
+      "d90": "গত ৯০ দিন",
+      "all": "সব সময়"
+    },
+    "kpi": {
+      "totalPatients": "মোট রোগী",
+      "new": "নতুন",
+      "consultations": "পরামর্শ",
+      "prescriptions": "প্রেসক্রিপশন",
+      "finalized": "চূড়ান্ত",
+      "draft": "খসড়া",
+      "appointments": "অ্যাপয়েন্টমেন্ট",
+      "activeMedicines": "সক্রিয় ওষুধ"
+    },
+    "sections": {
+      "gender": "রোগীর লিঙ্গভিত্তিক অনুপাত",
+      "rxStatus": "প্রেসক্রিপশনের অবস্থা",
+      "topMedicines": "সর্বাধিক ব্যবহৃত ওষুধ",
+      "dailyActivity": "দৈনিক কার্যক্রম"
+    },
+    "table": {
+      "date": "তারিখ"
+    }
+  },
+  "security": {
+    "lockScreen": {
+      "subtitle": "DoctorCare আনলক করতে আপনার PIN দিন",
+      "placeholder": "PIN লিখুন",
+      "unlock": "আনলক করুন",
+      "footer": "অফলাইন অ্যাপ লক (salted scrypt হ্যাশিং দিয়ে সুরক্ষিত)।"
+    },
+    "settings": {
+      "title": "অ্যাপ লক ও PIN নিরাপত্তা",
+      "subtitle": "স্টার্টআপ PIN ও অটো-লক দিয়ে রোগীর সব তথ্য সুরক্ষিত রাখুন।",
+      "enabled": "PIN লক চালু",
+      "disabled": "বন্ধ আছে",
+      "lockNow": "এখনই লক করুন",
+      "currentPin": "বর্তমান PIN",
+      "setPin": "নতুন PIN (৪–৮ সংখ্যা)",
+      "newPin": "নতুন PIN",
+      "confirmPin": "PIN নিশ্চিত করুন",
+      "autoLock": "কাজ না করলে অটো-লক",
+      "never": "কখনোই না (শুধু স্টার্টআপে)",
+      "enableBtn": "PIN লক চালু করুন",
+      "changePinBtn": "PIN পরিবর্তন করুন",
+      "disableBtn": "PIN লক বন্ধ করুন",
+      "encryptionNote": "PIN সরাসরি সেভ হয় না—salted scrypt হ্যাশ হিসেবে সংরক্ষিত হয়। সম্পূর্ণ SQLite ফাইল এনক্রিপশন (SQLCipher)-এর জন্য আলাদা নেটিভ বিল্ড প্রয়োজন।"
+    },
+    "errors": {
+      "pinFormat": "PIN অবশ্যই ৪ থেকে ৮ সংখ্যার হতে হবে।",
+      "pinMismatch": "দুটো PIN মিলছে না।",
+      "wrongPin": "ভুল PIN। আবার চেষ্টা করুন।"
+    },
+    "messages": {
+      "pinSaved": "অ্যাপ লক PIN সেভ হয়েছে।",
+      "pinDisabled": "অ্যাপ লক বন্ধ করা হয়েছে।",
+      "autoLockSaved": "অটো-লক সময় আপডেট হয়েছে।"
+    }
+  }
+}

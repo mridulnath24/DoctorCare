@@ -1,0 +1,65 @@
+appId: com.doctorcare.chamber
+productName: DoctorCare
+copyright: Copyright © 2026 Mridul Debnath
+
+directories:
+  buildResources: build
+  output: release
+
+asar: true
+asarUnpack:
+  - "**/node_modules/better-sqlite3/**"
+  - "**/*.node"
+
+files:
+  - dist/**/*
+  - dist-main/**/*
+  - package.json
+  - node_modules/**/*
+  - "!node_modules/*/{CHANGELOG.md,README.md,README,readme.md,readme}"
+  - "!node_modules/*/{test,__tests__,tests,powered-test,example,examples}"
+  - "!node_modules/**/*.d.ts"
+  - "!node_modules/**/*.map"
+
+extraResources:
+  - from: database/migrations
+    to: database/migrations
+    filter:
+      - "*.sql"
+  - from: database/seeds
+    to: database/seeds
+    filter:
+      - "*.csv"
+  - from: public/fonts
+    to: fonts
+    filter:
+      - "*.ttf"
+  - from: build
+    to: build
+    filter:
+      - "icon.ico"
+      - "icon.png"
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: build/icon.ico
+  artifactName: "${productName}-Setup-${version}.${ext}"
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  allowElevation: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: DoctorCare
+  deleteAppDataOnUninstall: false
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  installerHeaderIcon: build/icon.ico
+
+portable:
+  artifactName: "${productName}-Portable-${version}.${ext}"
